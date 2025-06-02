@@ -11,3 +11,9 @@ Welcome to the TDD wiki!
 ## 대안
 - 포기
 - 테스트 대역: mockito
+
+## 과정
+1. git 개요
+2. kata
+3. mocking
+4. 팀실습
