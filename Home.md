@@ -17,3 +17,10 @@ Welcome to the TDD wiki!
 2. kata
 3. mocking
 4. 팀실습
+
+## 키워드
+- 테스트먼저
+- 베이비스텝
+- 레드: 투두
+- 그린
+- 리팩터
